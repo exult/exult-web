@@ -70,7 +70,14 @@ function TryUpdateSnapshotRowWithHTTPHEAD(datetime_cell, size_cell, link_elem)
 {
     if (fetch)
     {
-        fetch(link_elem.href, {
+        url = new URL(link_elem);
+        // if the url for the link is for exult.sourceforge.io change it to use the host of this page
+        // so CORS doesn't cause trouble
+        if(url.host  === "exult.sourceforge.io" && window.location.origin !== url.origin){
+            url = new URL(url.pathname,window.location.href);
+        }
+
+        fetch(url.href, {
             method: 'HEAD',
         }).then((Response)=>
         {

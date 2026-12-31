@@ -1,63 +1,61 @@
 var static_snapshot_file_details = {
   'https://exult.sourceforge.io/snapshots/Exult.exe':  {
-   'content-length': '22609599',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:01 GMT',
+   'content-length': '27190523',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:07 GMT',
   },
   'https://exult.sourceforge.io/snapshots/Exult-snapshot.dmg':  {
-   'content-length': '18987604',
-   'last-modified': 'Sun, 17 Aug 2025 09:14:45 GMT',
+   'content-length': '20334299',
+   'last-modified': 'Tue, 29 Dec 2026 14:37:16 GMT',
   },
   'https://exult.sourceforge.io/snapshots/exult-snapshot-signed.apk':  {
-   'content-length': '61891514',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:10 GMT',
+   'content-length': '72315446',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:12 GMT',
   },
   'https://exult.sourceforge.io/snapshots/ExultStudio.exe':  {
-   'content-length': '66353433',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:03 GMT',
+   'content-length': '71676863',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:09 GMT',
   },
   'https://exult.sourceforge.io/snapshots/ExultStudio-snapshot.dmg':  {
-   'content-length': '65924488',
-   'last-modified': 'Sun, 17 Aug 2025 09:16:36 GMT',
+   'content-length': '70644682',
+   'last-modified': 'Tue, 29 Dec 2026 14:38:11 GMT',
   },
   'https://exult.sourceforge.io/snapshots/ExultTools.exe':  {
-   'content-length': '6117058',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:04 GMT',
+   'content-length': '6770688',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:09 GMT',
   },
   'https://exult.sourceforge.io/snapshots/exult_tools_macOS.zip':  {
-   'content-length': '4332453',
-   'last-modified': 'Sun, 17 Aug 2025 09:13:19 GMT',
+   'content-length': '4727367',
+   'last-modified': 'Tue, 29 Dec 2026 14:36:43 GMT',
   },
   'https://exult.sourceforge.io/snapshots/Gimp30Plugin.exe':  {
-   'content-length': '1947951',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:04 GMT',
+   'content-length': '2203727',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:09 GMT',
   },
   'https://exult.sourceforge.io/snapshots/Gimp30Plugin.pkg':  {
-   'content-length': '165305',
-   'last-modified': 'Sun, 30 Mar 2025 00:12:50 GMT',
   },
   'https://exult.sourceforge.io/snapshots/Gimp20Plugin.exe':  {
    'content-length': '1948888',
    'last-modified': 'Thu, 13 Feb 2025 02:23:49 GMT',
   },
   'https://exult.sourceforge.io/snapshots/exult_shp_win64.aseprite-extension':  {
-   'content-length': '774524',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:10 GMT',
+   'content-length': '810680',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:12 GMT',
   },
   'https://exult.sourceforge.io/snapshots/exult_shp_macos.aseprite-extension':  {
-   'content-length': '491964',
-   'last-modified': 'Sun, 17 Aug 2025 09:13:12 GMT',
+   'content-length': '486282',
+   'last-modified': 'Tue, 29 Dec 2026 14:36:32 GMT',
   },
   'https://exult.sourceforge.io/snapshots/Keyring.zip':  {
-   'content-length': '750018',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:04 GMT',
+   'content-length': '777962',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:09 GMT',
   },
   'https://exult.sourceforge.io/snapshots/Sifixes.zip':  {
-   'content-length': '336801',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:05 GMT',
+   'content-length': '345233',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:09 GMT',
   },
   'https://exult.sourceforge.io/snapshots/SFisland.zip':  {
-   'content-length': '284862',
-   'last-modified': 'Mon, 18 Aug 2025 03:53:05 GMT',
+   'content-length': '289182',
+   'last-modified': 'Wed, 30 Dec 2026 10:54:09 GMT',
   },
   'https://exult.sourceforge.io/snapshots/Ultima6.zip':  {
    'content-length': '57518046',
@@ -100,7 +98,35 @@ var static_snapshot_file_details = {
    'last-modified': 'Fri, 22 Jul 2016 15:17:25 GMT',
   },
   'https://exult.sourceforge.io/snapshots/JDHarding-UltimaVII.zip':  {
-  'content-length': '75255084',
-   'last-modified': 'Fri, 30 Aug 2025 14:00:00 GMT',
+   'content-length': '75255084',
+   'last-modified': 'Fri, 29 Aug 2025 12:00:00 GMT',
+  },
+  'https://exult.sourceforge.io/snapshots/translations/SS_translation_french.zip':  {
+   'content-length': '1071981',
+   'last-modified': 'Thu, 29 Jan 2026 13:38:37 GMT',
+  },
+  'https://exult.sourceforge.io/snapshots/translations/FoV_translation_spanish.zip':  {
+   'content-length': '5870336',
+   'last-modified': 'Thu, 29 Jan 2026 13:38:42 GMT',
+  },
+  'https://exult.sourceforge.io/snapshots/translations/SS_translation_spanish.zip':  {
+   'content-length': '6736847',
+   'last-modified': 'Thu, 29 Jan 2026 13:38:43 GMT',
+  },
+  'https://exult.sourceforge.io/snapshots/translations/FoV_translation_italian.zip':  {
+   'content-length': '11906772',
+   'last-modified': 'Thu, 29 Jan 2026 13:38:43 GMT',
+  },
+  'https://exult.sourceforge.io/snapshots/translations/SS_translation_italian.zip':  {
+   'content-length': '1473842',
+   'last-modified': 'Thu, 29 Jan 2026 13:38:37 GMT',
+  },
+  'https://exult.sourceforge.io/snapshots/translations/FoV_translation_russian.zip':  {
+   'content-length': '3393277',
+   'last-modified': 'Thu, 29 Jan 2026 13:38:38 GMT',
+  },
+  'https://exult.sourceforge.io/snapshots/translations/SS_translation_russian.zip':  {
+   'content-length': '919034',
+   'last-modified': 'Thu, 29 Jan 2026 13:38:37 GMT',
   },
 };
